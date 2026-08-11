@@ -1,0 +1,72 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #f1f5f9;
+  color: #1e293b;
+}
+
+::-webkit-scrollbar { width: 6px; }
+::-webkit-scrollbar-track { background: #f1f5f9; }
+::-webkit-scrollbar-thumb { background: #94a3b8; border-radius: 3px; }
+
+@layer components {
+  .btn-primary {
+    @apply bg-blue-600 text-white px-4 py-2 rounded-lg hover:bg-blue-700 transition-colors font-medium text-sm;
+  }
+  .btn-success {
+    @apply bg-emerald-600 text-white px-4 py-2 rounded-lg hover:bg-emerald-700 transition-colors font-medium text-sm;
+  }
+  .btn-danger {
+    @apply bg-red-600 text-white px-4 py-2 rounded-lg hover:bg-red-700 transition-colors font-medium text-sm;
+  }
+  .btn-warning {
+    @apply bg-amber-600 text-white px-4 py-2 rounded-lg hover:bg-amber-700 transition-colors font-medium text-sm;
+  }
+  .btn-outline {
+    @apply border border-slate-300 text-slate-700 px-4 py-2 rounded-lg hover:bg-slate-50 transition-colors font-medium text-sm;
+  }
+  .btn-sm {
+    @apply px-3 py-1.5 text-xs;
+  }
+  .input-field {
+    @apply w-full border border-slate-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 focus:border-transparent bg-white;
+  }
+  .select-field {
+    @apply w-full border border-slate-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 bg-white;
+  }
+  .card {
+    @apply bg-white rounded-lg border border-slate-200 p-5;
+  }
+  .table-container {
+    @apply overflow-x-auto;
+  }
+  .table-container table {
+    @apply w-full text-sm;
+  }
+  .table-container th {
+    @apply bg-slate-50 text-left px-4 py-3 font-semibold text-slate-600 border-b border-slate-200 text-xs uppercase tracking-wide;
+  }
+  .table-container td {
+    @apply px-4 py-3 border-b border-slate-100;
+  }
+  .table-container tr:hover {
+    @apply bg-slate-50;
+  }
+  .badge-success {
+    @apply inline-flex items-center px-2 py-0.5 rounded text-[11px] font-medium bg-emerald-100 text-emerald-700;
+  }
+  .badge-danger {
+    @apply inline-flex items-center px-2 py-0.5 rounded text-[11px] font-medium bg-red-100 text-red-700;
+  }
+  .badge-warning {
+    @apply inline-flex items-center px-2 py-0.5 rounded text-[11px] font-medium bg-amber-100 text-amber-700;
+  }
+  .badge-info {
+    @apply inline-flex items-center px-2 py-0.5 rounded text-[11px] font-medium bg-blue-100 text-blue-700;
+  }
+}
